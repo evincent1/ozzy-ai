@@ -39,3 +39,7 @@ Note: slide footers in the presentation read "MSBA Academic Success Coach". The 
 ---
 Maintained by Eryka Vincent, MSHI, PMP®. Private repository: restricted-access technical evidence.
 This documentation was organized with AI assistance (Claude) in December 2026 from existing project materials.
+
+## Presentation files
+
+[PowerPoint](presentations/ozzy-ai-executive-presentation.pptx) | [PDF](presentations/ozzy-ai-executive-presentation.pdf) | [Folder](presentations/)

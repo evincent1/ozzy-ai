@@ -12,7 +12,21 @@ Microsoft Copilot Studio: instructions, custom skills and knowledge grounding.
 I designed and built the agent.
 
 ## Technical evidence
-[DESIGN.md](DESIGN.md) describes the design at a high level. **No screenshots, exported configuration, code or recorded test results are included yet.**
+| File | What it is |
+|---|---|
+| [DESIGN.md](DESIGN.md) | High-level design |
+| [Overview presentation (PDF, 8 slides)](ozzy-ai-executive-presentation.pdf) | What the assistant is for and how to build your own |
+
+### Evidence not yet available
+No historical test records were found, so none are reported or reconstructed.
+
+| Missing | What would close the gap |
+|---|---|
+| Development screenshots | Captures of the Copilot Studio configuration, without private instructions or course material |
+| Test results | A dated test log: prompt, expected answer, actual answer, pass or fail |
+| Integration checks | A recorded attempt for Canvas, OneDrive and Microsoft To Do |
+
+Note: slide footers in the presentation read "MSBA Academic Success Coach". The wording is under review.
 
 ## Limitations and lessons learned
 - Capabilities are designed intentions; structured testing is still planned.

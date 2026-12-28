@@ -1,5 +1,9 @@
 # OZZY AI: personal academic assistant (prototype)
 
+| Type | Status | Data | Public release |
+|---|---|---|---|
+| Personal project | Prototype, not tested | No data stored here | Candidate, after owner review |
+
 ## Overview and objectives
 A personal AI study assistant I built while in graduate school to plan work, ask questions, study and draft, while I stay the one doing the learning. It is **not an official UNF product** and is not deployed for others.
 
